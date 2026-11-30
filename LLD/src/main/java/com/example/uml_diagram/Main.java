@@ -7,8 +7,6 @@ public class Main {
 
         ELectricCar car1 = new ELectricCar();
         car1.Charging();
-
-
     }
 }
 
