@@ -88,6 +88,12 @@ public class SOLIDMAIN {
 
         ShoppingCartStorage storage = new ShoppingCartStorage(cart);
         storage.saveToDatabase();
+
+//// calling all products
+//        ShoppingCartViewer viewer = new ShoppingCartViewer(cart);
+//        System.out.println("---------------------------------") ;
+//        System.out.println("Calling All products") ;
+//        viewer.displayAllProducts();
     }
 }
 
