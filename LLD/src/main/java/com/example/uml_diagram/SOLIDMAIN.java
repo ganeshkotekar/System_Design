@@ -3,7 +3,7 @@ package com.example.uml_diagram;
 import java.util.ArrayList;
 import java.util.List;
 
-
+// This is Single Responsibility Principle
 
 class Product{
     public String name;
