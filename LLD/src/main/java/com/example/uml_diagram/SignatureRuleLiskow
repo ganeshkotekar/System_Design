@@ -1,0 +1,4 @@
+// Signature has 3 duffrent types of rule
+// a  Method Arguement Rule : Same arguement should be there
+// b Return Type Rule(Coversion) : same return type should be there
+// c Exception Rule : Same exception should be there
