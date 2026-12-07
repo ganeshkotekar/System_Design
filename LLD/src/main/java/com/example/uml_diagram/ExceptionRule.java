@@ -2,7 +2,7 @@ package com.example.uml_diagram;
 //Signature Rule
 //c. Exception Rule : states what parent is been throwed exception same or narrow can throw child but not broder
 //eg : Exception -> IOException -> FileNotFoundException expected
-// IOException -> Exception : not allowed
+// IOException -> Exception : not allowed because IOexcpetion is child but Exception is parent so we cannot go up but can create narrow
 
 import java.io.FileNotFoundException;
 import java.io.IOException;

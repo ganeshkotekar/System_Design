@@ -6,7 +6,7 @@ package com.example.uml_diagram;
 // name, return type, and parameter types as the method it overrides. If the overriding method has a
 // different signature, it will not be considered an override and will instead be treated as a new
 // method.
-// which means what mparent class have the paramenter same parameter needs to be given to child class
+// which means what parent class have the paramenter same parameter needs to be given to child class
 
 class parent{
     void display(String name){
