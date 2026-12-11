@@ -1,6 +1,14 @@
 package com.example.uml_diagram;
 
+//Stratergy Design Pattern : Rather wi writing boiler plate or writing similar function in all actions wherever needed
+// which causes lenghty code and increaase in time complexity and not the best practise
+// SO here Stratergy Design Pattern  comes into picture it divide all seperate patterns like if you need walking functionality
+//write interface of walkable and define walk method and implement in child class in deferent behaviours and write logic wrt to their behaviour
+//same way write to ask amny functions like flyable/Eatable /........
+//Then create an client to call all interfaces and make an constructor and write one single method whhere it can call all the interfaces and their methods and then in main class create an object of client and call the method to get all the functionality
+// then make object in main n call client method
 
+//Instead of writing multiple if-else conditions, we create separate classes for different behaviours and choose which behaviour to execute at runtime.
 
 // --- Strategy Interface for Walk ---
 interface walkable{
